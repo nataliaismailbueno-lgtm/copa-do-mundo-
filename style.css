@@ -1,0 +1,93 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho (Título e Subtítulo) */
+header {
+    background: linear-gradient(135deg, #006400, #004b23); /* Tons de verde futebol */
+    color: #ffffff;
+    text-align: center;
+    padding: 3rem 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+    color: #ffcc00; /* Amarelo ouro */
+}
+
+header h2 {
+    font-size: 1.3rem;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* Layout do Conteúdo */
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Estilização da Matéria */
+.materia {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+}
+
+.materia h3 {
+    font-size: 2rem;
+    color: #1b4332;
+    margin-bottom: 0.5rem;
+}
+
+.meta-info {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+.materia p {
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+    text-align: justify;
+}
+
+/* Citação em destaque */
+blockquote {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #006400;
+    border-left: 4px solid #ffcc00;
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+    background-color: #f9f9f9;
+    padding: 1rem;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #1b4332;
+    color: #fff;
+    font-size: 0.9rem;
+    margin-top: 3rem;
+}
